@@ -1,0 +1,15 @@
+CYBER SECURITY SCAN REPORT
+========================================
+
+Target: https://www.youtube.com
+Date: 2026-05-27_19-11-10
+
+Missing Security Headers:
+None
+
+Open Ports:
+- Port 80: http
+- Port 443: https
+
+SQL Injection Test:
+No SQL Injection vulnerability found
